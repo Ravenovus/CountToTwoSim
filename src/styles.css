@@ -15,8 +15,40 @@
     padding:16px;
     min-width: 450px;
     min-height: 450px;
+    max-width: 450px;
+    max-width: 450px;
 
     display: flex;
     flex-direction: column;
+    align-items: center;
 
+}
+
+.scorePair{
+    display: flex;
+    gap: 6px;
+}
+
+.towerSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+
+#marker{
+    align-self:center;
+}
+
+.tower{
+    display: flex;
+    max-width: 30px;
+    min-width: 30px;
+    max-height: 30px;
+    min-height: 30px;
+    border: solid;
+    border-radius: 45px;
+    align-content: center;
+    justify-content: center;
 }
