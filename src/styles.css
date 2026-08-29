@@ -1,0 +1,22 @@
+.diffSelectList > li{
+  padding : 4px;
+}
+
+.boardManager{
+    display: flex;
+    gap:20%;
+
+}
+
+.testArea{
+    border-style: solid;
+    border-width: 6px;
+    border-color: black;
+    padding:16px;
+    min-width: 450px;
+    min-height: 450px;
+
+    display: flex;
+    flex-direction: column;
+
+}

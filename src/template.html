@@ -3,9 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Count To Two</title>
 </head>
 <body>
-    
+    <h1>Lets learn together how to count to two as in second item from a certain point!</h1>
+    <div class="boardManager">
+        <div class="leftSide">
+            <h3>First! Pick a difficulty to start with:</h3>
+            <ul class="diffSelectList">
+                <li><button id="Diff1Select">Difficulty 1 - Horizontal</button></li>
+                <li><button id="Diff2Select">Difficulty 2 - Vertical</button></li>
+                <li><button id="Diff3Select">Difficulty 3 - Circular</button></li>
+            </ul>
+        </div>
+        <div class="rightSide">
+            <div class="testArea">
+                <div class="score">
+                    <div class="scorePair">
+                        <div>Success:</div>
+                        <div id="successScore"></div>
+                    </div>
+                    <div class="scorePair">
+                        <div>Failure:</div>
+                        <div id="failureScore"></div>
+                    </div>
+                </div>
+                <p id="explanation"></p>
+                <div class="towerSection">
+                    <img src="./images/FF14AMarker.png" height="64px" alt="">
+                    <div class="towers"></div>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
